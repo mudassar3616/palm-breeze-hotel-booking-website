@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Palm Breeze Hotel — Practice Booking Website</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a class="logo" href="#">Palm<span>Breeze</span></a><nav><a href="#rooms">Rooms</a><a href="#book">Book</a><a href="#faq">FAQ</a></nav></header>
+<section class="hero"><p class="tag">Practice / sample website — not a real hotel</p><h1>Rest easy, book in minutes.</h1><p>Sample hotel booking site with room search, filters and a live stay-price calculator.</p><a class="btn" href="#rooms">Browse sample rooms</a></section>
+<section id="rooms"><h2>Sample rooms</h2>
+<div class="controls"><input id="search" type="search" placeholder="Search rooms e.g. sea, family, suite">
+<select id="guests"><option value="0">Any guests</option><option value="2">2+ guests</option><option value="4">4+ guests</option></select>
+<select id="sort"><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></div>
+<div class="grid" id="roomGrid"></div><p id="noResult" hidden>No sample rooms match your search.</p></section>
+<section id="book" class="panel"><h2>Sample booking</h2><form id="form" novalidate>
+<label>Room <select id="room"></select></label>
+<label>Check-in <input id="checkin" type="date" required></label>
+<label>Check-out <input id="checkout" type="date" required></label>
+<label>Name <input id="name" required></label><label>Email <input id="email" type="email" required></label>
+<p id="total" aria-live="polite"></p><button class="btn">Request sample booking</button><p id="formMsg" aria-live="polite"></p></form></section>
+<section id="faq"><h2>FAQ</h2>
+<div class="faq"><button>Is this a real booking?</button><div>No. This is a practice website with sample rooms and prices. Nothing is reserved or charged.</div></div>
+<div class="faq"><button>What is included in the total?</button><div>Sample nightly rate × nights, plus a 5% sample service fee shown in the calculator.</div></div>
+<div class="faq"><button>Can I cancel?</button><div>There is no real reservation to cancel in this demo.</div></div></section>
+<footer>Palm Breeze — practice project. All rooms, prices and details are sample data.</footer>
+<script src="script.js"></script></body></html>
